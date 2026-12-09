@@ -735,7 +735,7 @@
         "uuid": "a09ccbbc-4bb9-481e-aed2-68be83e016a9"
       }
     ],
-    "used_designators": "PMT1-2,C1-14,R1-45,TP1-15,T1-2,#PWR1-18,L1-5,Q1-17,U1-2,D1-9,J1-2,RV1,R82\\-100k1,H1-4",
+    "used_designators": "PMT1-2,C1-14,#GND1,R1-45,TP1-17,T1-2,#PWR1-18,L1-5,Q1-17,U1-2,D1-9,J1-2,RV1,R82\\-100k1,H1-4,#SYM1-5",
     "variants": []
   },
   "sheets": [
