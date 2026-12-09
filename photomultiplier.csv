@@ -1,0 +1,49 @@
+Reference;Qty;Value;Exclude from Board;Footprint;Material
+C1,C2,C3,C4;4;10n/500V;Excluded from board;Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P10.00mm;
+C5;1;10n;;Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm;
+C6;1;100n;;Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder;
+C7;1;10u/25V;;Capacitor_THT:CP_Radial_D10.0mm_P3.50mm;
+C8;1;220n/160V;;Capacitor_THT:C_Rect_L11.0mm_W2.8mm_P10.00mm_MKT;MKP
+C9,C10,C11,C12;4;C;;Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P10.00mm;
+C13;1;47-100p;Excluded from board;;C0G/NP0
+C14;1;100n;;Capacitor_THT:C_Disc_D4.3mm_W1.9mm_P5.00mm;X7R
+D1;1;1N4148;;Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal;
+D2,D3,D4,D5;4;D;;Diode_SMD:D_MELF-RM10_Universal_Handsoldering;
+D6,D7;2;1N4148;Excluded from board;Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal;
+L1;1;L_Ferrite;;Inductor_THT:L_Radial_D12.0mm_P5.00mm_Neosid_SD12k_style2;
+PMT1;1;PMTx08Dyn_Shld;Excluded from board;;
+Q1;1;IRF7324;;Package_SO:SOIC-8_3.9x4.9mm_P1.27mm;
+Q2,Q3;2;D1616;;Package_TO_SOT_THT:TO-92L_Inline_Wide;
+R1;1;47k;Excluded from board;;
+R2,R3,R4,R5,R6,R7,R8,R9,R10,R11,R12;11;390-470k;Excluded from board;;
+R13;1;820k-1M;Excluded from board;;
+R14;1;1k;;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R15;1;47k;;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R16;1;10k;;Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical;
+R17,R18,R19,R20,R21,R22;6;6M8;;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R23;1;100k;;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R24,R25;2;3k3;;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R26,R27;2;10R;;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R40;1;100R;;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R41;1;10k;;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R42;1;13k;;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+R43;1;0R1-1R;;Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal;
+RV1;1;10k;;Potentiometer_THT:Potentiometer_Alps_RK09Y11_Single_Horizontal;
+T1;1;;;Transformer_THT:Transformer_CHK_EI30-2VA_2xSec;
+TP1;1;Anode;Excluded from board;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP2;1;G;Excluded from board;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP3;1;Catode/HV-;Excluded from board;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP4;1;HV_PRE;;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP5;1;GND;;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP6;1;HV;;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP7;1;GND;Excluded from board;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP8;1;OP_OUT;;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP9;1;+12V;;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP10;1;REF;;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP11;1;SHUNT-H;;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP12;1;SHUNT-L;;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP13;1;G2;;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP14;1;G1;;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+TP15;1;DIV_OUT;;TestPoint:TestPoint_Loop_D2.50mm_Drill1.0mm;
+U1;1;LM358;;Package_DIP:DIP-8_W7.62mm_LongPads;
+U2;1;TL431LP;;Package_TO_SOT_THT:TO-92L_Inline_Wide;
