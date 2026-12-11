@@ -3086,8 +3086,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 158.75 81.28 0)
-		(mirror y)
+		(at 158.75 81.28 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3097,7 +3096,7 @@
 		(dnp no)
 		(uuid "becd6fa3-f5a8-4544-bde8-734c79b168fa")
 		(property "Reference" "C8"
-			(at 154.94 80.0099 0)
+			(at 154.94 82.5501 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3108,7 +3107,7 @@
 			)
 		)
 		(property "Value" "220n/160V"
-			(at 154.94 82.5499 0)
+			(at 154.94 80.0101 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3119,7 +3118,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Rect_L11.0mm_W2.8mm_P10.00mm_MKT"
-			(at 157.7848 85.09 0)
+			(at 157.7848 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3163,7 +3162,7 @@
 			)
 		)
 		(property "Material" "MKP"
-			(at 152.654 84.836 0)
+			(at 152.654 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
